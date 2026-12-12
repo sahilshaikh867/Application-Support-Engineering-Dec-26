@@ -342,13 +342,13 @@ git --version
 ### Step 3 – Clone the Repository
 
 ```bash
-git clone https://github.com/sahilshaikh867/Application-Support-Engineering.git
+git clone https://github.com/sahilshaikh867/Application-Support-Engineering-Dec-26.git
 ```
 
 ### Step 4 – Navigate to the Repository
 
 ```bash
-cd Application-Support-Engineering
+cd Application-Support-Engineering-Dec-26
 ```
 
 ### Step 5 – View Available Modules
