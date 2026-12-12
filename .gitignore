@@ -1,0 +1,19 @@
+# Local environment files and private cloud credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.ppk
+
+# Terraform local files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
