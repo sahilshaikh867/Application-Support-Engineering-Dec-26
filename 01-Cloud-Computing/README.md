@@ -28,10 +28,12 @@ By the end of the module, students should be able to:
 
 The following roadmap follows the main course curriculum. Links are added as chapters are published.
 
+**Theory progress:** 2 of 14 chapters published (14.3%).
+
 | Chapter | Topic | Status |
 |---|---|---|
 | 01 | [Introduction to IT Infrastructure](Notes/01-Introduction-to-IT-Infrastructure.md) | Available |
-| 02 | Traditional Computing vs Cloud Computing | Planned |
+| 02 | [Traditional Computing vs Cloud Computing](Notes/02-Traditional-vs-Cloud-Computing.md) | Available |
 | 03 | Virtualization, Hypervisors and Virtual Machines | Planned |
 | 04 | Introduction to Cloud Computing, Characteristics, Advantages and Limitations | Planned |
 | 05 | Cloud Service Models: IaaS, PaaS and SaaS | Planned |
