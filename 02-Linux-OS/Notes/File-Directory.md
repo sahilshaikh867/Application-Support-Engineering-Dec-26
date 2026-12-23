@@ -11,40 +11,6 @@ Imagine you have joined an IT company as a Linux Administrator. Your company is 
 
 During this practical, you will perform these operations using Linux commands.
 
-## **2. Target project structure**
-
-**ecommerce**
-
-**frontend/**
-
-index.html
-
-style.css
-
-script.js
-
-**backend/**
-
-app.py
-
-requirements.txt
-
-**config/**
-
-application.conf
-
-**logs/**
-
-access.log
-
-error.log
-
-**backup/**
-
-**database/**
-
-database.sql
-
 # **Part 1 — Basic directory operations**
 
 ## **Step 1 — Check the current working directory**
